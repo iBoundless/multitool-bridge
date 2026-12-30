@@ -1,0 +1,10 @@
+{
+  "name": "multitool-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./provider/index.ts" },
+  "scripts": { "test": "node --test test/*.test.*" },
+  "peerDependencies": { "@opencode/plugin": "^2.5.1" }
+}

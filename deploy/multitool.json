@@ -1,0 +1,10 @@
+{
+  "$schema": "./config-schema.json",
+  "plugin": ["file://@REPO@/bridge/plugin.js"],
+  "permission": { "*": "deny", "doom_loop": "allow", "oc_*": "allow" },
+  "tools": { "memory": false },
+  "compaction": { "auto": false },
+  "tool_output": { "max_lines": 1000000, "max_bytes": 100000000 },
+  "share": "disabled",
+  "autoupdate": false
+}
